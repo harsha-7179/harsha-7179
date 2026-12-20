@@ -1,23 +1,19 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3d59a1,100:70a5fd&height=220&section=header&text=Harsha%20Kesanupalle&fontSize=50&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Engineer%20%20%E2%80%A2%20%20Applied%20AI%20%20%E2%80%A2%20%20CSE%20%2727&descSize=18&descAlignY=56" alt="Harsha Kesanupalle" width="100%" />
+  <img src="./assets/banner.svg" alt="Harsha Kesanupalle — Full-Stack Engineer · Applied AI · CSE '27" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=70A5FD&center=true&vCenter=true&width=760&lines=I+build+full-stack+products+end+to+end;Full-Stack+Developer+Intern+%40+LazyIntern;Django+%E2%80%A2+Flask+%E2%80%A2+MySQL+%E2%80%A2+PostgreSQL+%E2%80%A2+Vertex+AI;Building+AI+agents+with+long-term+memory;Open+to+SDE+internships+%26+2027+new-grad+roles" alt="Typing intro" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/harsha-kesanupalle-904677302/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
-  <a href="mailto:sreeharshah.2006@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/harsha_7179/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.linkedin.com/in/harsha-kesanupalle-904677302/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="mailto:sreeharshah.2006@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email" /></a>
+  <a href="https://leetcode.com/u/harsha_7179/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
   <!-- Uncomment and paste your resume link (Google Drive / PDF) -->
-  <!-- <a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-1a1b27?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a> -->
+  <!-- <a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-161b22?style=for-the-badge&logo=readdotcv&logoColor=22d3ee" alt="Resume" /></a> -->
 </p>
 
 ---
 
-## 👋 About Me
+## About Me
 
 I'm a Computer Science undergraduate at the **Institute of Aeronautical Engineering, Hyderabad** (Class of 2027) and a **Full-Stack Developer Intern at LazyIntern**. I enjoy owning features end to end — designing the database, writing the backend, building the UI, and shipping it to real users.
 
@@ -44,7 +40,7 @@ Lately my focus is **applied AI in production software**: agents with long-term 
 
 ---
 
-## 💼 Experience
+## Experience
 
 **Full-Stack Web Developer Intern** · [LazyIntern](https://lazyintern.com) <!-- add dates, e.g. · Jun 2026 – Present -->
 - Build and ship production features across a **Django + MySQL** backend and the web frontend.
@@ -53,7 +49,7 @@ Lately my focus is **applied AI in production software**: agents with long-term 
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -105,7 +101,7 @@ Lately my focus is **applied AI in production software**: agents with long-term 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Area | Technologies |
 |:--|:--|
@@ -118,15 +114,15 @@ Lately my focus is **applied AI in production software**: agents with long-term 
 
 ---
 
-## 📊 GitHub & LeetCode Activity
+## Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=harsha-7179&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsha-7179&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=batchfile,procfile" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=harsha-7179&show_icons=true&bg_color=0b0f17&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9&border_color=30363d&border_radius=12&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsha-7179&layout=compact&bg_color=0b0f17&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9&border_color=30363d&border_radius=12&langs_count=6&hide=batchfile,procfile" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=harsha-7179&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="170" src="https://streak-stats.demolab.com?user=harsha-7179&background=0B0F17&ring=A78BFA&fire=22D3EE&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A78BFA&sideLabels=8B949E&dates=6E7681&stroke=30363D&border=30363D&border_radius=12" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -151,5 +147,5 @@ Lately my focus is **applied AI in production software**: agents with long-term 
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,50:3d59a1,100:1a1b27&height=110&section=footer" alt="footer" width="100%" />
+  <img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%" />
 </p>
