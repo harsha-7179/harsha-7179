@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="./assets/banner.svg" alt="Harsha Kesanupalle — Full-Stack Engineer · Applied AI · CSE '27" width="100%" />
+  <img src="./banner.svg" alt="Harsha Kesanupalle — Full-Stack Engineer · Applied AI · CSE '27" width="100%" />
 </p>
 
 <p align="center">
@@ -147,5 +147,5 @@ Lately my focus is **applied AI in production software**: agents with long-term 
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%" />
+  <img src="./footer.svg" alt="Thanks for stopping by" width="100%" />
 </p>
