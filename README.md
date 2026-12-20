@@ -129,14 +129,6 @@ Lately my focus is **applied AI in production software**: agents with long-term 
   <a href="https://leetcode.com/u/harsha_7179/"><img src="https://leetcard.jacoblin.cool/harsha_7179?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12" alt="LeetCode stats" /></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsha-7179/harsha-7179/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harsha-7179/harsha-7179/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/harsha-7179/harsha-7179/output/github-snake.svg" />
-  </picture>
-</p>
-
 ---
 
 <p align="center">
